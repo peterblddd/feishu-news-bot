@@ -7,16 +7,10 @@
 
     <key>ProgramArguments</key>
     <array>
-        <string>/Library/Frameworks/Python.framework/Versions/3.13/bin/python3</string>
-        <string>/Users/Administrator/Codebase/bots/feishu-news-bot/news_bot.py</string>
+        <string>/bin/sh</string>
+        <string>-c</string>
+        <string>set -a &amp;&amp; source /Users/Administrator/Codebase/bots/feishu-news-bot/.env &amp;&amp; /Library/Frameworks/Python.framework/Versions/3.13/bin/python3 /Users/Administrator/Codebase/bots/feishu-news-bot/news_bot.py</string>
     </array>
-
-    <!-- Set your Feishu group bot webhook URL here -->
-    <key>EnvironmentVariables</key>
-    <dict>
-        <key>FEISHU_WEBHOOK_URL</key>
-        <string>https://open.feishu.cn/open-apis/bot/v2/hook/a243944e-103e-4840-8880-e9521cec1ffe</string>
-    </dict>
 
     <!-- Run every hour at :00 -->
     <key>StartCalendarInterval</key>

@@ -24,10 +24,7 @@ from difflib import SequenceMatcher
 CST = timezone(timedelta(hours=8))  # UTC+8
 
 # ─── Config ───────────────────────────────────────────────────────────────────
-OPENNEWS_TOKEN = os.environ.get(
-    "OPENNEWS_TOKEN",
-    "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjoiM2RldnZwV3plS3Y4RzFOZWNXNE1tVHhTNFV1dVdDWTM0bVRRS0RKWDJQSnoiLCJub25jZSI6ImJlOGVjM2RkLTY5Y2QtNGY4My05NjllLTYzZGE1MzJiOWY4MCIsImlhdCI6MTc3MzAzMDUxNSwianRpIjoiNzY2MzA5MWUtNWM2My00YzY2LTk4OTQtNjQwOTBmNDBhZTg2In0.8SH23xCQqlPSuwhqXlg4IHS3QulEjP1qzLubVeMcRw8",
-)
+OPENNEWS_TOKEN = os.environ.get("OPENNEWS_TOKEN", "")
 API_BASE = "https://ai.6551.io"
 
 # Feishu custom bot webhook — set this to your group bot URL!
