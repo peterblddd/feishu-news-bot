@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>io.antigravity.feishu-news-bot</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/Library/Frameworks/Python.framework/Versions/3.13/bin/python3</string>
+        <string>/Users/Administrator/Codebase/bots/feishu-news-bot/news_bot.py</string>
+    </array>
+
+    <!-- Set your Feishu group bot webhook URL here -->
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>FEISHU_WEBHOOK_URL</key>
+        <string>https://open.feishu.cn/open-apis/bot/v2/hook/a243944e-103e-4840-8880-e9521cec1ffe</string>
+    </dict>
+
+    <!-- Run every hour at :00 -->
+    <key>StartCalendarInterval</key>
+    <dict>
+        <key>Minute</key>
+        <integer>0</integer>
+    </dict>
+
+    <key>RunAtLoad</key>
+    <true/>
+
+    <key>StandardOutPath</key>
+    <string>/tmp/feishu-news-bot.log</string>
+    <key>StandardErrorPath</key>
+    <string>/tmp/feishu-news-bot.err</string>
+</dict>
+</plist>
